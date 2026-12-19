@@ -1,51 +1,85 @@
 <!doctype html>
 <html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wiki · Ruinstorm</title><meta name="theme-color" content="#101523">
+<title>Wiki · Ruinstorm</title><meta name="theme-color" content="#171e2f">
 <link rel="icon" href="../art/blade.png"><link rel="stylesheet" href="../site.css">
 <script type="module" src="../site.js"></script></head>
 <body>
 <header class="mast">
-  <nav aria-label="Main"><a class="home" href="../" aria-label="Ruinstorm home"><span class="crest"></span><span>Ruinstorm</span></a>
-  <a href="../#trailer">Trailer</a><a class="action" href="../play/">Play alpha</a>
-  <a href="../blog/">Blog</a><a href="../wiki/">Wiki</a></nav>
+  <a href="../" class="home" aria-label="Ruinstorm home"><img src="../art/logo.png" width="192" height="64" alt="Ruinstorm"></a>
+  <nav aria-label="Social" class="social">
+    <a href="https://x.com/cwkx" aria-label="X" title="@cwkx"><svg viewBox="0 0 17 15" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M1 1h5v1H1zM13 1h2v1H13zM2 2h2v1H2zM5 2h2v1H5zM12 2h2v1H12zM3 3h1v1H3zM6 3h1v1H6zM11 3h2v1H11zM3 4h2v1H3zM6 4h2v1H6zM10 4h2v1H10zM4 5h2v1H4zM7 5h4v1H7zM5 6h2v1H5zM8 6h2v1H8zM6 7h1v1H6zM9 7h1v1H9zM6 8h2v1H6zM9 8h2v1H9zM5 9h4v1H5zM10 9h2v1H10zM4 10h2v1H4zM7 10h2v1H7zM11 10h1v1H11zM3 11h2v1H3zM8 11h2v1H8zM11 11h2v1H11zM2 12h2v1H2zM9 12h2v1H9zM12 12h2v1H12zM1 13h2v1H1zM10 13h5v1H10z"/></svg></a>
+    <a href="https://www.youtube.com/@cwkx" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 17 15" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 2h11v1H3zM1 3h15v1H1zM1 4h5v1H1zM7 4h9v1H7zM0 5h6v1H0zM9 5h8v1H9zM0 6h6v1H0zM11 6h6v1H11zM0 7h6v1H0zM12 7h5v1H12zM0 8h6v1H0zM11 8h6v1H11zM0 9h6v1H0zM9 9h8v1H9zM1 10h5v1H1zM7 10h9v1H7zM1 11h15v1H1zM3 12h11v1H3z"/></svg></a>
+    <a href="https://www.reddit.com/r/cwkx" aria-label="Reddit" title="r/cwkx"><svg viewBox="0 0 17 15" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M9 0h2v1H9zM13 0h2v1H13zM9 1h1v1H9zM11 1h5v1H11zM8 2h2v1H8zM13 2h2v1H13zM8 3h1v1H8zM8 4h1v1H8zM1 5h2v1H1zM5 5h7v1H5zM14 5h2v1H14zM0 6h1v1H0zM3 6h11v1H3zM16 6h1v1H16zM0 7h1v1H0zM2 7h13v1H2zM16 7h1v1H16zM1 8h3v1H1zM6 8h5v1H6zM13 8h3v1H13zM1 9h3v1H1zM6 9h5v1H6zM13 9h3v1H13zM1 10h15v1H1zM2 11h3v1H2zM6 11h5v1H6zM12 11h3v1H12zM3 12h3v1H3zM11 12h3v1H11zM4 13h9v1H4zM6 14h5v1H6z"/></svg></a>
+    <a href="https://bsky.app/profile/cwkx.bsky.social" aria-label="Bluesky" title="@cwkx.bsky.social"><svg viewBox="0 0 17 15" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M1 1h2v1H1zM14 1h2v1H14zM0 2h5v1H0zM12 2h5v1H12zM0 3h6v1H0zM11 3h6v1H11zM0 4h7v1H0zM10 4h7v1H10zM0 5h8v1H0zM9 5h8v1H9zM1 6h15v1H1zM1 7h15v1H1zM4 8h9v1H4zM3 9h5v1H3zM9 9h5v1H9zM2 10h6v1H2zM9 10h6v1H9zM2 11h5v1H2zM10 11h5v1H10zM3 12h4v1H3zM10 12h4v1H10zM4 13h2v1H4zM11 13h2v1H11z"/></svg></a>
+  </nav>
+  <nav aria-label="Main" class="bookmarks">
+    <a href="../blog/"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M13 3h1v1H13zM11 4h1v1H11zM13 4h1v1H13zM12 5h1v1H12zM9 6h2v1H9zM9 7h1v1H9zM11 11h2v1H11zM13 12h1v1H13zM13 13h1v1H13zM4 14h2v1H4zM13 14h1v1H13zM8 15h6v1H8z"/><path fill="#825c43" d="M14 1h1v1H14zM13 2h2v1H13zM12 3h1v1H12zM10 5h2v1H10zM8 7h1v1H8zM7 8h1v1H7zM12 10h1v1H12zM10 11h1v1H10zM1 13h1v1H1zM10 13h1v1H10zM12 13h1v1H12zM6 14h2v1H6zM11 14h2v1H11z"/><path fill="#bf9261" d="M12 2h1v1H12zM11 3h1v1H11zM10 4h1v1H10zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7zM5 8h2v1H5zM4 9h2v1H4zM4 10h1v1H4zM3 11h1v1H3zM1 12h1v1H1zM12 12h1v1H12zM11 13h1v1H11z"/><path fill="#e2be87" d="M14 0h1v1H14zM12 1h2v1H12zM10 2h2v1H10zM9 3h2v1H9zM9 4h1v1H9zM8 5h1v1H8zM7 6h1v1H7zM6 7h1v1H6zM3 10h1v1H3zM10 10h2v1H10zM2 11h1v1H2zM2 12h1v1H2z"/><path fill="#ffedbd" d="M13 0h1v1H13zM10 1h2v1H10zM9 2h1v1H9zM8 3h1v1H8zM7 4h2v1H7zM7 5h1v1H7zM6 6h1v1H6zM5 10h1v1H5zM4 11h1v1H4zM10 12h1v1H10z"/><path fill="#9bbbd2" d="M9 12h1v1H9zM11 12h1v1H11zM9 13h1v1H9zM10 14h1v1H10z"/><path fill="#466787" d="M9 14h1v1H9z"/></svg>Blog</a><i aria-hidden="true"></i><a href="../wiki/" aria-current="page"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 12h3v1H2zM11 12h3v1H11zM2 13h2v1H2zM6 13h1v1H6zM9 13h1v1H9zM12 13h2v1H12zM7 14h1v1H7z"/><path fill="#825c43" d="M0 4h1v1H0zM15 4h1v1H15zM0 5h1v1H0zM15 5h1v1H15zM0 6h1v1H0zM15 6h1v1H15zM0 7h1v1H0zM15 7h1v1H15zM0 8h1v1H0zM15 8h1v1H15zM0 9h1v1H0zM15 9h1v1H15zM0 10h1v1H0zM15 10h1v1H15zM0 11h1v1H0zM15 11h1v1H15zM1 12h1v1H1zM5 12h2v1H5zM9 12h2v1H9zM14 12h1v1H14zM4 13h2v1H4zM10 13h2v1H10zM8 14h1v1H8z"/><path fill="#bf9261" d="M3 4h2v1H3zM11 4h2v1H11zM6 5h1v1H6zM9 5h1v1H9zM13 5h1v1H13zM3 6h2v1H3zM6 6h1v1H6zM9 6h1v1H9zM11 6h2v1H11zM6 7h1v1H6zM9 7h1v1H9zM3 8h2v1H3zM6 8h1v1H6zM9 8h1v1H9zM11 8h1v1H11zM6 9h1v1H6zM9 9h1v1H9zM2 10h5v1H2zM9 10h5v1H9zM1 11h1v1H1zM6 11h1v1H6zM9 11h1v1H9zM14 11h1v1H14zM0 12h1v1H0zM15 12h1v1H15zM7 13h2v1H7z"/><path fill="#e2be87" d="M2 3h3v1H2zM11 3h3v1H11zM2 4h1v1H2zM5 4h2v1H5zM9 4h2v1H9zM13 4h1v1H13zM2 5h4v1H2zM7 5h2v1H7zM10 5h3v1H10zM2 6h1v1H2zM5 6h1v1H5zM7 6h2v1H7zM10 6h1v1H10zM13 6h1v1H13zM2 7h4v1H2zM7 7h2v1H7zM10 7h4v1H10zM2 8h1v1H2zM5 8h1v1H5zM7 8h2v1H7zM10 8h1v1H10zM12 8h2v1H12zM2 9h4v1H2zM7 9h2v1H7zM10 9h4v1H10zM7 10h2v1H7zM5 11h1v1H5zM7 11h2v1H7zM10 11h1v1H10zM7 12h2v1H7z"/><path fill="#ffedbd" d="M2 2h3v1H2zM11 2h3v1H11zM1 3h1v1H1zM5 3h2v1H5zM9 3h2v1H9zM14 3h1v1H14zM1 4h1v1H1zM7 4h2v1H7zM14 4h1v1H14zM1 5h1v1H1zM14 5h1v1H14zM1 6h1v1H1zM14 6h1v1H14zM1 7h1v1H1zM14 7h1v1H14zM1 8h1v1H1zM14 8h1v1H14zM1 9h1v1H1zM14 9h1v1H14zM1 10h1v1H1zM14 10h1v1H14zM2 11h3v1H2zM11 11h3v1H11z"/></svg>Wiki</a>
+  </nav>
 </header>
 
 <main class="library">
-<p class="kicker">Player guide &nbsp; / &nbsp; PRE-RELEASE ALPHA v0.1</p>
 <h1>Ruinstorm Wiki</h1>
-<nav class="contents" aria-label="Wiki sections"><a href="#first">First steps</a><a href="#climb">Climbing</a><a href="#eggs">Leviathans</a><a href="#party">Party</a><a href="#work">Work</a><a href="#items">Item catalogue</a></nav>
+<nav class="contents" aria-label="Wiki sections"><a href="#first">First steps</a><a href="#climb">Climbing</a><a href="#party">Party</a><a href="#road">Combat</a><a href="#work">Work</a><a href="#eggs">Leviathans</a><a href="#sea">Sailing</a><a href="#items">Items</a></nav>
 <div class="guide" id="first">
-  <section><h2>First steps</h2><p>Choose <strong>Adventure</strong>, then double-click a portrait or press <strong>Begin</strong>. Elwin starts near Hob’s cabin with Odin. Ria begins in a locked tower. Her opening depicts abuse. For a different start, make a traveller of your own.</p>
-  <p>On a phone, turn to landscape. Use the thumb stick to move. The two hand buttons are <b>A</b> and <b>B</b>. Tap <b>X</b> for actions, or tap the little prompt near your feet. To give or use an item, drag it from the pack onto the world.</p></section>
+  <section><img width="576" height="324" src="../art/hearth.png" alt="Hob and the ravens at the cabin"><h2>First steps</h2>
+    <p>Pick Adventure. Double-click a portrait or press Begin. Elwin starts at the cabin with Odin. Ria starts in a locked tower. You can also make your own traveller.</p>
+    <p>On a phone, steer with the stick. Tap ↑ to jump. A and B control your hands. X is the action button. You can also tap the prompt beside your feet.</p></section>
   <section><h2>Keyboard</h2><dl>
-  <dt>Walk / jump / duck</dt><dd>A D / W / S</dd>
+  <dt>Walk</dt><dd>A D</dd><dt>Jump / duck</dt><dd>W / S</dd>
   <dt>Left hand</dt><dd>Q · J · Z</dd><dt>Right hand</dt><dd>E · K · X</dd>
   <dt>Action / acrobatics</dt><dd>F · L · C</dd>
   <dt>Talk near a door</dt><dd>T</dd>
   <dt>Shared pack / map</dt><dd>B / M</dd>
-  <dt>Rotate a held item in the pack</dt><dd>R</dd>
+  <dt>Turn a piece in the pack</dt><dd>R</dd>
   </dl></section>
 </div>
-<div class="guide" id="climb">
-  <img width="576" height="324" loading="lazy" src="../art/roofline.png" alt="Crossing a roof in Durhelm">
-  <section><h2>Climbing</h2><p>Start with a low branch or a roof edge. Run towards it, jump with <b>W</b> and hold <b>F</b> as your hands reach the edge. Aim for the lip, not the middle of the trunk.</p><p>While hanging, move sideways with <b>A</b> or <b>D</b>. Press <b>W</b> to pull up, <b>F</b> to jump away or <b>S</b> to drop. In the tower, wait for Black before taking the window.</p></section>
-</div>
-<div class="guide" id="eggs">
-<section><h2>Hatching a leviathan</h2><p>Ask Hob about music. Look under the birches west of the cabin, or in the wheat fields west of Durhelm. Make a two-by-two space in <strong>Materials</strong> and press <b>F</b> by the egg.</p>
-<p>Carry one egg at a time. Return to Hob or equip your own lute. Press <b>F</b> to set down the egg, then play three notes with <b>Q E F</b> or <b>J K L</b>. Try a repeated low note. Talk to Hob again, then drag a meal from <strong>Consumables</strong> onto the hatchling. It takes four meals, at least an hour of game time apart, to raise it. Use the egg button in the pack to check its tune and appetite.</p></section>
-<section id="party"><h2>Party &amp; riding</h2><p>Head east to Neugen’s paddock. Get fruit from Neugen and feed a horse by dragging food onto it. Give it time to chew. At 75 affinity ask it to join. Stand next to it and press <b>F</b> to ride. Stop to dismount.</p>
-<p>In <strong>B → Party</strong>, drag a rider onto a mount. Place a traveller on foot touching the left edge of your own tile to share a grown drake. Double-tap a tile to rest or recall a companion. The same pack supplies everyone.</p></section>
-</div>
-<section id="work"><h2>Work along the Elver</h2>
-<details><summary>Fishing from the drawbridge</summary><p>At the Elver, use <b>F</b> when you see Cast. Elsewhere, equip a rod and use its hand by the water. Wait through the little nibble. When the tip bends low, hold <b>F</b> and steer against the fish. Lift with <b>W</b> or ease off with <b>S</b>. The other hand cancels.</p></details>
-<details><summary>From wheat to a fresh loaf</summary><p>Tap <b>F</b> at a plot to harvest, sow and water. Hold the action before moving to work down the row. Mill two wheat. Trade one more for starter at the shelf left of Cob’s door. Knead at the table, prove by the fire for 8–10 game hours, then bake for 25 game minutes.</p></details>
-<details><summary>Cooking &amp; gifts</summary><p>At the bakehouse, open the pack near the table and drag one ingredient onto another. Try berries with a cup of flour for a sweet pie. Take pastry to the oven or a hot meal to the fire. Drag the finished dish onto a friend. Their preferences and the last thing you gave them matter.</p></details>
-<details><summary>Shaping a blade at the forge</summary><p>In the castle forge, walk left and heat a held weapon, or drag it from the pack onto the fire. Take it in tongs to the anvil on the right. Hold the action to hammer and reheat when it cools. Take a horseshoe order at the bench for more stock.</p></details>
+<section class="guide" id="climb">
+  <img width="576" height="324" loading="lazy" src="../art/roofline.png" alt="Black leads Ria onto a roof in Durhelm">
+  <div><h2>Climbing</h2><p>Run towards a low branch or a roof. Jump with <b>W</b>. Hold <b>F</b> as your hands reach the edge.</p><p>Move along the ledge with <b>A</b> or <b>D</b>. Press <b>W</b> to pull up, <b>F</b> to leap away or <b>S</b> to drop.</p></div>
 </section>
-<section id="items"><div class="ornament"></div><h2>Item catalogue</h2><p>Drawn from the alpha inventory. Sizes are pack squares. Weapon power runs from first use to mastery at the basic grade. Armour adds to protection. Forging and the wearer’s training can change these values.</p>
-<div class="filters"><label>Find an item <input type="search" placeholder="Try longbow or music" id="find"></label><label>Category <select id="group"><option value="">All categories</option></select></label><output id="count" aria-live="polite"></output></div>
+<section class="guide" id="party">
+  <img width="576" height="324" loading="lazy" src="../art/party.png" alt="Arranging riders and mounts in the party grid">
+  <div><h2>Party and riding</h2>
+    <p>Walk east to Neugen’s paddock. Get some fruit from Neugen and drag it onto a horse. Wait for the horse to finish chewing. At 75 affinity you can invite it along. Stand beside it and press <b>F</b> to ride. Stop to dismount.</p>
+    <p>Open the pack with <b>B</b>. Under Party, drag a rider onto a mount. Double-tap a companion to ask them to rest or follow you. A resting companion keeps their place in the pack.</p>
+    <p>At the foot of the treetop village stairs, talk to Glyn. Once you’ve heard his four knocks, choose <b>Party → Invite</b>. Walk up to the basket together and press <b>F</b>.</p>
+    <p>Double-tap a leviathan to see its tune and meals. Resting ones have a pause mark. You can call one at Hob’s cabin or the falls.</p>
+    <p>A grown drake can carry you and two companions. Drag them onto the drake in Party, one at a time. At a low gate, hold <b>W</b> to fly over or stop and press <b>F</b> to get off.</p></div>
+</section>
+<section class="guide" id="road">
+  <img width="576" height="324" loading="lazy" src="../art/forest.png" alt="Elwin facing an axe-wielding bandit in Hearthwood">
+  <div><h2>West of the cabin</h2>
+    <p>Before you head into the woods, open the pack with <b>B</b>. Put Elwin’s blade in his right hand and his shield in his left. Hold <b>J</b> to guard. Release it and tap <b>K</b> to strike.</p>
+    <p>Knock a bandit down with your fists and you can help them up. Press <b>F</b> beside them and stay still while you tend them.</p>
+    <p>To dress game, face the fallen animal. Hold <b>S</b> and use the hand carrying a blade or axe. Press <b>F</b> to pick up the cut.</p></div>
+</section>
+<section id="work"><h2>Work along the Elver</h2>
+<div class="workbench">
+<section><img width="576" height="324" loading="lazy" src="../art/breakfast.png" alt="Ria by the bakery hearth"><h3>Breakfast at Marcy’s</h3><p>On Ria’s first morning, go downstairs with <b>S</b>. At the kitchen table, press <b>F</b> to take vegetables, then again to mix the carrot and potato. Go right to the fire and press <b>F</b> to cook the pottage.</p></section>
+<section><img width="576" height="324" loading="lazy" src="../art/study.png" alt="Keldrin’s scales and brass scope"><h3>Keldrin’s study</h3><p>East of the bakery, ask Keldrin about his two stones. Press <b>F</b> beside the scales, then at the brass scope on the right. Take what you saw back to the open book. Show Keldrin your drawing.</p></section>
+<section><img width="576" height="324" loading="lazy" src="../art/bite.png" alt="A fishing line drawn taut in the Elver"><h3>Fishing</h3><p>Press <b>F</b> at the drawbridge when you see Cast. Elsewhere, use a rod by the water. Wait for the tip to bend low. Hold <b>F</b> to reel in and steer against the fish. Lift with <b>W</b> or ease off with <b>S</b>.</p></section>
+<section><img width="576" height="324" loading="lazy" src="../art/harvest.png" alt="Gathering wheat in the fields below the mill"><h3>Growing wheat</h3><p>Tap <b>F</b> at a plot to harvest, sow and water. Hold it before moving to work down the row. Take two wheat to the mill. Trade another for starter at the shelf left of Cob’s door.</p></section>
+<section><img width="576" height="324" loading="lazy" src="../art/supper.png" alt="Cooking pottage at the hearth"><h3>Baking and cooking</h3><p>At a table, drag one ingredient onto another in the pack. Knead bread, prove by the fire for 8–10 game hours and bake for 25 game minutes. Berries and a cup of flour make a sweet pie. Drag the finished dish onto a friend to give it away.</p></section>
+<section><img width="576" height="324" loading="lazy" src="../art/blow.png" alt="Hammering a hot blade at the anvil"><h3>Smithing</h3><p>Inside the castle forge, hold a weapon by the fire or drag it onto the coals. Take it in tongs to the anvil on the right. Hold <b>F</b> to hammer. Reheat it when it cools. The bench has horseshoe orders.</p></section>
+</div></section>
+<section class="guide" id="eggs">
+  <img width="576" height="324" loading="lazy" src="../art/hatch.png" alt="Elwin plays a tune to the egg beside Hob’s cabin">
+  <div><h2>Hatching a leviathan</h2>
+    <p>Beyond Dawn, watch where your raven lands in the foothills. Look in the grass just before the mammoth. Leave a two-by-two space in Materials. Press <b>F</b> to pick up the egg.</p>
+    <p>Borrow Hob’s lute at the cabin. Out on the road, equip your own lute or Clary’s flute and press <b>F</b> on level ground. Play three notes with <b>Q E F</b> or <b>J K L</b>. Try repeating the low note.</p>
+    <p>Ask Hob what the hatchling likes. Drag a meal from Consumables onto it. It needs four meals, at least an hour of game time apart. The egg button in the pack shows its tune and appetite.</p>
+    <p>You can call a different leviathan at Hob’s or at the spring beyond the mammoth. Bring two grown ones to the falls to pair them.</p></div>
+</section>
+<section class="guide" id="sea">
+  <img width="576" height="324" loading="lazy" src="../art/crossing.png" alt="Elwin, Ria, Black and Marcy on deck in the Salt Reach">
+  <div><h2>Sailing the Salt Reach</h2>
+    <p>Take the monastery lift down to the harbour. Walk past the two small boats to the boarding stairs. Get off your mount and press <b>F</b> by the rope.</p>
+    <p>Hold <b>D</b> to head out. Turn back with <b>A</b> when the gulls fall quiet. Keep going until the ship stops at the pier. Press <b>F</b> to step ashore.</p></div>
+</section>
+<section id="items"><h2>Items</h2><p>Open a marked entry for recipes, favourite treats or forge costs. Sizes are in pack squares. Power runs from first use to mastery before forging.</p>
+<div class="filters"><label>Find an item <input type="search" id="find"></label><label>Category <select id="group"><option value="">All categories</option></select></label><output id="count" aria-live="polite"></output></div>
 <div class="items" id="results"></div><noscript>Turn on JavaScript to search the inventory.</noscript></section>
 </main>
-<footer><a href="../">Ruinstorm</a><a href="../blog/">Blog</a><a href="../play/">Play alpha</a></footer>
+<footer><a href="../">Home</a><a href="../blog/">Blog</a><a href="../play/">Play alpha</a></footer>
 </body></html>
