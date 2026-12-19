@@ -3,41 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ruinstorm · Play the development alpha</title>
-<meta name="theme-color" content="#101523">
+<title>Ruinstorm · A pixel art role-playing adventure</title>
+<meta name="theme-color" content="#111927">
 <meta name="description" content="Climb the roofs of Durhelm, teach a leviathan its first song and take a promise to a cat seriously. Play the Ruinstorm pre-release development alpha in your browser.">
 <meta property="og:image" content="https://ruinstorm.com/art/outriders.png">
-<meta property="og:title" content="Ruinstorm · A world of your own">
+<meta property="og:title" content="Ruinstorm · Play the development alpha">
 <link rel="icon" href="art/blade.png">
-<link rel="preload" href="art/hearth.png" as="image">
+<link rel="preload" href="art/outriders.png" as="image">
 <link rel="stylesheet" href="site.css">
 <script type="module" src="site.js"></script>
 </head>
-<body class="landing">
-<header class="scene">
-  <img class="clearing" src="art/hearth.png" alt="Hob plays his lute beside the firelit cabin under the oak in Hearthwood.">
-  <nav aria-label="Main"><a href="blog/">Blog</a><i></i><a href="wiki/">Wiki</a></nav>
-  <div class="opening">
-    <h1><img src="art/logo.png" alt="Ruinstorm" width="192" height="64"></h1>
-    <p class="version">Pre-release development alpha <span>v0.1</span></p>
-    <div class="actions"><a class="button primary" href="play/"><span class="sword" aria-hidden="true"></span>Play alpha</a>
-    <a class="button" href="trailer.mp4" id="watch"><span class="triangle" aria-hidden="true"></span>Watch the trailer</a></div>
-  </div>
+<body>
+<header class="mast">
+  <nav aria-label="Main"><a class="home" href="./" aria-label="Ruinstorm home"><span class="crest"></span><span>Ruinstorm</span></a>
+  <a href="./#trailer">Trailer</a><a class="action" href="./play/">Play alpha</a>
+  <a href="./blog/">Blog</a><a href="./wiki/">Wiki</a></nav>
 </header>
+
+<div class="banner">
+  <img class="riders" width="576" height="324" src="art/outriders.png" alt="A company of riders crosses the Elver fields under a wheeling griffin.">
+  <h1><img src="art/logo.png" alt="Ruinstorm" width="192" height="64"></h1>
+</div>
 <main>
-  <section class="intro">
-    <div class="ornament"></div>
-    <h2>Where will you begin?</h2>
-    <p>In a locked room high above Durhelm, Ria knows there’s a cat in the rafters. Out in Hearthwood, Elwin has a crow for company and a warm egg to find.</p>
+  <section class="lede" id="game">
+    <div class="copy">
+      <p class="kicker">Pre-release development alpha &nbsp;·&nbsp; v0.1</p>
+      <h2>Choose your story</h2>
+      <p>Escape across the rooftops of Durhelm, raise a leviathan with a song or settle down by the river.</p>
+      <div class="links"><a class="action" href="play/">Play alpha</a><a class="textlink" href="wiki/#first">Getting started</a></div>
+    </div>
+    <a class="film" id="watch" href="trailer.mp4">
+      <span id="trailer"></span>
+      <img width="576" height="324" src="art/vigil.png" alt="Arianna faces Jörmungandr">
+      <span class="play" aria-hidden="true"></span>
+      <span class="caption">Watch the trailer <time datetime="PT1M30S">1:30</time></span>
+    </a>
   </section>
-  <div class="chapters">
-    <a href="wiki/#climb"><img width="576" height="324" src="art/roofline.png" alt="Durhelm rooftops at night"><span>Movement</span><h3>Over the rooftops</h3><p>Find a grip, swing up and jump to the next roof.</p></a>
-    <a href="wiki/#eggs"><img width="576" height="324" src="art/outriders.png" alt="Riders in the fields below the mill"><span>Companions</span><h3>A song for a shell</h3><p>Play three notes, feed a hatchling and take a friend flying.</p></a>
-    <a href="blog/"><img width="576" height="324" src="art/paleDawn.png" alt="An evening at the canal"><span>Development blog</span><h3>First days in the alpha</h3><p>Explore what’s playable in this first release.</p></a>
-  </div>
-  <p class="notice">Single-player · Saves in this browser · Landscape recommended<br>Ria’s opening depicts abuse. Choose Elwin for a gentler start. Combat injury detail can be reduced in Settings.</p>
 </main>
-<footer><a href="wiki/">Game wiki</a><a href="blog/">Blog</a><a href="play/">Play alpha</a></footer>
+<section class="browse">
+  <div class="page">
+    <div class="rule"><h2>Explore the world</h2></div>
+    <div class="gallery">
+      <figure><img id="view" alt="Black and Ria cross the roofline by moonlight" loading="lazy" width="576" height="324" src="art/roofline.png"><figcaption id="place" aria-live="polite">Durhelm · The midnight walk</figcaption></figure>
+      <div class="places">
+        <a href="art/roofline.png" aria-current="true" data-caption="Durhelm · The midnight walk"><img loading="lazy" alt="Black and Ria cross the roofline by moonlight" src="art/roofline.png"><span>Durhelm</span></a>
+        <a href="art/hearth.png" data-caption="Hearthwood · Hob’s cabin"><img loading="lazy" alt="Hob plays his lute beneath an old oak" src="art/hearth.png"><span>Hearthwood</span></a>
+        <a href="art/barley.png" data-caption="The Elver · A harvest by the mill"><img loading="lazy" alt="Bringing in wheat by the windmill" src="art/barley.png"><span>The west fields</span></a>
+        <a href="art/paleDawn.png" data-caption="Dawn · The old canal"><img loading="lazy" alt="The stone arch at Dawn reflected in the water" src="art/paleDawn.png"><span>Dawn</span></a>
+      </div>
+    </div>
+    <div class="field-links"><a href="wiki/#climb">Climbing</a><a href="wiki/#eggs">Hatching leviathans</a><a href="wiki/#work">Farming &amp; fishing</a><a href="wiki/#items">Item catalogue</a></div>
+  </div>
+</section>
+<section class="news page">
+  <div class="rule"><h2>Development blog</h2></div>
+  <a href="blog/"><img loading="lazy" width="576" height="324" src="art/tyne.png" alt="Durhelm by moonlight">
+    <div><p class="kicker">Alpha v0.1</p><h3>First days in Ruinstorm</h3><p>What’s playable today, and what’s still to come.</p><span class="textlink">Read the post</span></div>
+  </a>
+</section>
+<footer><p>Single-player · Saves in this browser · Landscape recommended</p><details><summary>Content information</summary><p>Ria’s opening depicts abuse. Choose Elwin for a gentler start. Reduce injury detail in Settings.</p></details>
+<nav><a href="blog/">Blog</a><a href="wiki/">Wiki</a><a href="play/">Play alpha</a></nav></footer>
 <dialog aria-label="Watch the Ruinstorm trailer"><form method="dialog"><button aria-label="Close trailer">Close ×</button></form>
 <video controls playsinline preload="none" poster="art/vigil.png" width="1152" height="648"></video>
 <p>Includes staged scenes from the world in development. <a href="blog/">What can I play?</a></p></dialog>
