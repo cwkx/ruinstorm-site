@@ -9,9 +9,9 @@
 <meta property="og:image" content="https://ruinstorm.com/art/outriders.png">
 <meta property="og:title" content="Ruinstorm">
 <link rel="icon" href="art/blade.png">
-<link rel="preload" href="art/elver.png" as="image">
-<link rel="stylesheet" href="site.css">
-<script type="module" src="site.js"></script>
+<link rel="preload" href="art/clearing.png" as="image">
+<link rel="stylesheet" href="site.css?v=8de436d8c81a">
+<script type="module" src="site.js?v=18e6a93ab62b"></script>
 </head>
 <body class="landing">
 <header class="mast">
@@ -29,8 +29,8 @@
 
 <main>
   <section class="banner">
-    <img class="valley" width="864" height="324" src="art/elver.png" alt="Daybreak at the mill on the Elver.">
-    <video class="valley" width="864" height="324" muted playsinline loop preload="none" aria-hidden="true" hidden></video>
+    <img class="valley" width="576" height="324" src="art/clearing.png" alt="Hob plays his lute by the pond. A doe and her fawn graze under the oak.">
+    <video class="valley" width="576" height="324" muted playsinline loop preload="none" aria-hidden="true" hidden></video>
     <div class="opening">
       <h1><img src="art/logo.png" alt="Ruinstorm" width="192" height="64"></h1>
       <a class="action" href="play/"><img src="art/blade.png" width="26" height="26" alt="">Play alpha</a>
@@ -42,30 +42,21 @@
     <h2 class="rule"><a href="#trailer" id="film-title">Watch the trailer</a></h2>
     <div class="film framed">
       <button class="cat" aria-label="Pet Black" title="Black"></button>
-      <a id="watch" href="trailer.mp4" aria-label="Play Ruinstorm trailer">
+      <a id="watch" href="trailer.mp4?v=crossing4k1" aria-label="Play Ruinstorm trailer">
         <img width="576" height="324" src="art/vigil.png" alt="Arianna faces Jörmungandr">
-        <svg class="play" aria-hidden="true" width="78" height="60" viewBox="0 0 26 20" shape-rendering="crispEdges">
-          <path fill="#101828" d="M3 0h20v1h2v2h1v14h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
-          <path fill="#877667" d="M3 1h20v1h1v1h1v14h-1v1h-1v1H3v-1H2v-1H1V3h1V2h1z"/>
-          <path fill="#dbc6a4" d="M3 1h20v1H3zM2 2h1v1H2zM23 2h1v1h-1z"/>
-          <path fill="currentColor" d="M4 2h18v1h2v14h-2v1H4v-1H2V3h2z"/>
-          <path fill="#7891aa" d="M4 2h18v1H4zM2 3h2v1H2zM22 3h2v1h-2z"/>
-          <path fill="#182235" d="M4 16h18v1h-1v1H5v-1H4zM10 11h9v1h-2v1h-2v1h-2v1h-2v1h-1z"/>
-          <path fill="#efd4a5" d="M10 5h1v1h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2v1h-1z"/>
-          <path fill="#fff2cb" d="M10 5h1v1h2v1h2v1h2v1h2v1h-9z"/>
-        </svg>
+        <span class="play" aria-hidden="true"></span>
       </a>
-      <video controls playsinline preload="none" poster="art/vigil.png" width="1152" height="648" aria-label="Ruinstorm trailer" hidden></video>
+      <video controls playsinline preload="none" poster="art/vigil.png" width="3840" height="2160" aria-label="Ruinstorm trailer" hidden></video>
     </div>
   </section>
   <section class="intro" aria-labelledby="start">
     <div>
       <h2 id="start">Getting started</h2>
-      <p>Ruinstorm is a role-playing game you can play in your browser. In <b>Adventure</b>, you can make your own character or step into someone else’s story.</p>
-      <p>Try Ria if you fancy a midnight escape across the rooftops. As Elwin, head east from Hob’s cabin to the farm. Ask Neugen about the horses.</p>
+      <p>Make a character in <b>Adventure</b> or take up a story already under way.</p>
+      <p>Ria has one way out of Durhelm and a cat who knows the rooftops. For a quieter start, play as Elwin. Follow the road east from the cabin and ask Neugen about the horses.</p>
       <p class="guide-links"><a href="wiki/#first">Controls and first steps</a></p>
     </div>
-    <div class="nest" aria-hidden="true"></div>
+    <canvas class="nest" width="208" height="144" aria-hidden="true"></canvas>
   </section>
   <section class="gallery" aria-label="Places">
     <figure class="framed"><img id="view" alt="Black and Ria cross the roofline by moonlight" loading="lazy" width="576" height="324" src="art/roofline.png"></figure>
