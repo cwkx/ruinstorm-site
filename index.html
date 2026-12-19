@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ruinstorm · A pixel art role-playing adventure</title>
 <meta name="theme-color" content="#111927">
-<meta name="description" content="Climb the roofs of Durhelm, teach a leviathan its first song and take a promise to a cat seriously. Play the Ruinstorm pre-release development alpha in your browser.">
+<meta name="description" content="Climb the roofs of Durhelm, teach a leviathan its first song and take a promise to a cat seriously. Play the Ruinstorm pre-release alpha v0.1 in your browser.">
 <meta property="og:image" content="https://ruinstorm.com/art/outriders.png">
-<meta property="og:title" content="Ruinstorm · Play the development alpha">
+<meta property="og:title" content="Ruinstorm · Play the pre-release alpha v0.1">
 <link rel="icon" href="art/blade.png">
-<link rel="preload" href="art/outriders.png" as="image">
+<link rel="preload" href="art/elver.png" as="image">
 <link rel="stylesheet" href="site.css">
 <script type="module" src="site.js"></script>
 </head>
@@ -21,13 +21,15 @@
 </header>
 
 <div class="banner">
-  <img class="riders" width="576" height="324" src="art/outriders.png" alt="A company of riders crosses the Elver fields under a wheeling griffin.">
+  <img class="valley" width="576" height="216" src="art/elver.png" alt="The Elver windmill above a field of wheat at sunrise.">
+  <video class="valley" width="576" height="216" muted playsinline loop preload="none" aria-hidden="true" hidden></video>
   <h1><img src="art/logo.png" alt="Ruinstorm" width="192" height="64"></h1>
+  <button id="motion" aria-label="Pause animation" hidden></button>
 </div>
 <main>
   <section class="lede" id="game">
     <div class="copy">
-      <p class="kicker">Pre-release development alpha &nbsp;·&nbsp; v0.1</p>
+      <p class="kicker">PRE-RELEASE ALPHA v0.1</p>
       <h2>Choose your story</h2>
       <p>Escape across the rooftops of Durhelm, raise a leviathan with a song or settle down by the river.</p>
       <div class="links"><a class="action" href="play/">Play alpha</a><a class="textlink" href="wiki/#first">Getting started</a></div>
@@ -58,7 +60,7 @@
 <section class="news page">
   <div class="rule"><h2>Development blog</h2></div>
   <a href="blog/"><img loading="lazy" width="576" height="324" src="art/tyne.png" alt="Durhelm by moonlight">
-    <div><p class="kicker">Alpha v0.1</p><h3>First days in Ruinstorm</h3><p>What’s playable today, and what’s still to come.</p><span class="textlink">Read the post</span></div>
+    <div><p class="kicker">PRE-RELEASE ALPHA v0.1</p><h3>First days in Ruinstorm</h3><p>What’s playable today, and what’s still to come.</p><span class="textlink">Read the post</span></div>
   </a>
 </section>
 <footer><p>Single-player · Saves in this browser · Landscape recommended</p><details><summary>Content information</summary><p>Ria’s opening depicts abuse. Choose Elwin for a gentler start. Reduce injury detail in Settings.</p></details>
