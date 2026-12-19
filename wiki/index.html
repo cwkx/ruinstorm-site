@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiki · Ruinstorm</title><meta name="theme-color" content="#101523">
+<link rel="icon" href="../art/blade.png"><link rel="stylesheet" href="../site.css">
+<script type="module" src="../site.js"></script></head>
+<body>
+<header class="bar"><a href="../"><img src="../art/logo.png" width="192" height="64" alt="Ruinstorm home"></a><nav aria-label="Main"><a href="../blog/">Blog</a><a aria-current="page" href="./">Wiki</a><a href="../play/">Play alpha</a></nav></header>
+<main class="library">
+<p class="kicker">Player guide &nbsp; / &nbsp; Pre-release development alpha v0.1</p>
+<h1>Ruinstorm Wiki</h1>
+<nav class="contents" aria-label="Wiki sections"><a href="#first">First steps</a><a href="#climb">Climbing</a><a href="#eggs">Leviathans</a><a href="#party">Party</a><a href="#work">Work</a><a href="#items">Item catalogue</a></nav>
+<div class="guide" id="first">
+  <section><h2>First steps</h2><p>Choose <strong>Adventure</strong>, then double-click a portrait or press <strong>Begin</strong>. Elwin starts near Hob’s cabin with Odin. Ria begins in a locked tower. Her opening depicts abuse. For a different start, make a traveller of your own.</p>
+  <p>On a phone, turn to landscape. Use the thumb stick to move. The two hand buttons are <b>A</b> and <b>B</b>. Tap <b>X</b> for actions, or tap the little prompt near your feet. To give or use an item, drag it from the pack onto the world.</p></section>
+  <section><h2>Keyboard</h2><dl>
+  <dt>Walk / jump / duck</dt><dd>A D / W / S</dd>
+  <dt>Left hand</dt><dd>Q · J · Z</dd><dt>Right hand</dt><dd>E · K · X</dd>
+  <dt>Action / acrobatics</dt><dd>F · L · C</dd>
+  <dt>Talk near a door</dt><dd>T</dd>
+  <dt>Shared pack / map</dt><dd>B / M</dd>
+  <dt>Rotate a held item in the pack</dt><dd>R</dd>
+  </dl></section>
+</div>
+<div class="guide" id="climb">
+  <img width="576" height="324" loading="lazy" src="../art/roofline.png" alt="Crossing a roof in Durhelm">
+  <section><h2>Climbing</h2><p>Start with a low branch or a roof edge. Run towards it, jump with <b>W</b> and hold <b>F</b> as your hands reach the edge. Aim for the lip, not the middle of the trunk.</p><p>While hanging, move sideways with <b>A</b> or <b>D</b>. Press <b>W</b> to pull up, <b>F</b> to jump away or <b>S</b> to drop. In the tower, wait for Black before taking the window.</p></section>
+</div>
+<div class="guide" id="eggs">
+<section><h2>Hatching a leviathan</h2><p>Ask Hob about music. Look under the birches west of the cabin, before the wolves. Make a two-by-two space in <strong>Materials</strong> and press <b>F</b> by the egg.</p>
+<p>Go back to Hob. Press <b>F</b> and play three notes with <b>Q E F</b> or <b>J K L</b>. Try a repeated low note. Talk to Hob again, then drag a meal from <strong>Consumables</strong> onto the hatchling. It takes four meals, at least an hour of game time apart, to raise it. Use the egg button in the pack to check its tune and appetite.</p></section>
+<section id="party"><h2>Party &amp; riding</h2><p>Head east to Neugen’s paddock. Get fruit from Neugen and feed a horse by dragging food onto it. Give it time to chew. At 75 affinity ask it to join. Stand next to it and press <b>F</b> to ride. Stop to dismount.</p>
+<p>In <strong>B → Party</strong>, drag a rider onto a mount. Place a traveller on foot touching the left edge of your own tile to share a grown drake. Double-tap a tile to rest or recall a companion. The same pack supplies everyone.</p></section>
+</div>
+<section id="work"><h2>Work along the Elver</h2>
+<details open><summary>Fishing from the drawbridge</summary><p>At the Elver, use <b>F</b> when you see Cast. Elsewhere, equip a rod and use its hand by the water. Wait through the little nibble. When the tip bends low, hold <b>F</b> and steer against the fish. Lift with <b>W</b> or ease off with <b>S</b>. The other hand cancels.</p></details>
+<details><summary>From wheat to a fresh loaf</summary><p>Tap <b>F</b> at a plot to harvest, sow and water. Hold the action before moving to work down the row. Mill two wheat. Trade one more for starter at the shelf left of Cob’s door. Knead at the table, prove by the fire for 8–10 game hours, then bake for 25 game minutes.</p></details>
+<details><summary>Cooking &amp; gifts</summary><p>At the bakehouse, open the pack near the table and drag one ingredient onto another. Try berries with a cup of flour for a sweet pie. Take pastry to the oven or a hot meal to the fire. Drag the finished dish onto a friend. Their preferences and the last thing you gave them matter.</p></details>
+<details><summary>Shaping a blade at the forge</summary><p>In the castle forge, walk left and heat a held weapon, or drag it from the pack onto the fire. Take it in tongs to the anvil on the right. Hold the action to hammer and reheat when it cools. Take a horseshoe order at the bench for more stock.</p></details>
+</section>
+<section id="items"><div class="ornament"></div><h2>Item catalogue</h2><p>Drawn from the alpha inventory. Sizes are pack squares. Weapon power runs from first use to mastery at the basic grade. Armour adds to protection. Forging and the wearer’s training can change these values.</p>
+<div class="filters"><label>Find an item <input type="search" placeholder="Try longbow or music" id="find"></label><label>Category <select id="group"><option value="">All categories</option></select></label><output id="count" aria-live="polite"></output></div>
+<div class="items" id="results"></div><noscript>Turn on JavaScript to search the inventory.</noscript></section>
+</main>
+<footer><a href="../">Ruinstorm</a><a href="../blog/">Blog</a><a href="../play/">Play alpha</a></footer>
+</body></html>
